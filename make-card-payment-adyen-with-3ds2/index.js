@@ -32,8 +32,14 @@ const enterCardDetailsContinueAdyen3dsAndConfirm = async function (nextUrl, card
     const outerIframeElement = await page.waitForSelector('iframe.iframe-3ds')
     const outerFrame = await outerIframeElement.contentFrame()
 
-    const innerIframeElement = await outerFrame.waitForSelector('iframe[name="threeDSIframe"]')
-    const innerFrame = await innerIframeElement.contentFrame()
+    const midIframeElement = await outerFrame.waitForSelector('iframe[name="threeDSIframe"]')
+    const midFrame = await midIframeElement.contentFrame()
+
+    await new Promise(resolve => setTimeout(resolve, 1000))
+
+    const innerFrameElement = await midFrame.waitForSelector('iframe[name="acs-iframe"]')
+    const innerFrame = await innerFrameElement.contentFrame()
+
     // wait for the iFrame to load
     await new Promise(resolve => setTimeout(resolve, 1000))
     await innerFrame.waitForSelector('#password-input')
