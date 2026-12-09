@@ -37,8 +37,8 @@ const enterCardDetailsContinueAdyen3dsAndConfirm = async function (nextUrl, card
 
     await new Promise(resolve => setTimeout(resolve, 1000))
 
-    const innerFrameElement = await midFrame.waitForSelector('iframe[name="acs-iframe"]')
-    const innerFrame = await innerFrameElement.contentFrame()
+    const acsIframeElement = await midFrame.$('iframe[name="acs-iframe"]')
+    const innerFrame = acsIframeElement ? await acsIframeElement.contentFrame() : midFrame
 
     // wait for the iFrame to load
     await new Promise(resolve => setTimeout(resolve, 1000))
