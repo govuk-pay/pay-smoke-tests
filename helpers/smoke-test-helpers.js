@@ -1,5 +1,5 @@
-const synthetics = require('Synthetics')
-const log = require('SyntheticsLogger')
+const synthetics = require('@aws/synthetics-puppeteer')
+const log = require('@aws/synthetics-logger')
 const https = require('https')
 const { S3 } = require('@aws-sdk/client-s3')
 const { SecretsManager } = require('@aws-sdk/client-secrets-manager')

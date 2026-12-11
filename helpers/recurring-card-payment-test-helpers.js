@@ -1,4 +1,4 @@
-const log = require('SyntheticsLogger')
+const log = require('@aws/synthetics-logger')
 const smokeTestHelpers = require('./smoke-test-helpers')
 const agreementTestHelpers = require('./agreement-test-helpers')
 

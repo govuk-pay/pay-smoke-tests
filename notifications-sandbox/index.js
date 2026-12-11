@@ -1,7 +1,7 @@
 const { ENVIRONMENT } = process.env
 const https = require('https')
 
-const log = require('SyntheticsLogger')
+const log = require('@aws/synthetics-logger')
 const smokeTestHelpers = require('../helpers/smoke-test-helpers')
 
 exports.handler = async () => {
