@@ -1,6 +1,6 @@
 const { ENVIRONMENT, WEBHOOKS_ENABLED } = process.env
 
-const log = require('SyntheticsLogger')
+const log = require('@aws/synthetics-logger')
 const smokeTestHelpers = require('../helpers/smoke-test-helpers')
 
 const sandboxCard = {

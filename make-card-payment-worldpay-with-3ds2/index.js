@@ -1,7 +1,7 @@
 const { ENVIRONMENT, WEBHOOKS_ENABLED } = process.env
 
-const synthetics = require('Synthetics')
-const log = require('SyntheticsLogger')
+const synthetics = require('@aws/synthetics-puppeteer')
+const log = require('@aws/synthetics-logger')
 const smokeTestHelpers = require('../helpers/smoke-test-helpers')
 
 const worldpay3ds2Card = {

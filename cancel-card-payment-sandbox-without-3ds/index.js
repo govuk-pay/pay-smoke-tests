@@ -1,6 +1,6 @@
 const { ENVIRONMENT } = process.env
 
-const log = require('SyntheticsLogger')
+const log = require('@aws/synthetics-logger')
 const smokeTestHelpers = require('../helpers/smoke-test-helpers')
 const https = require('https')
 
